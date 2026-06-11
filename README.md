@@ -5,9 +5,9 @@
 ## 🦌 Huntly — digital infrastructure for local commerce
 My main project: a cross-platform app (Flutter + Supabase) that turns paper supermarket
 leaflets into structured digital deals through an OCR + LLM pipeline I built —
-**10,000+ mapped stores, 600,000+ offers**. Now pivoting it into the digital layer for
-rural commerce: free, concierge-quality digital storefronts and browsable menus for the
-small businesses that delivery platforms ignore.
+**10,000+ mapped stores, 600,000+ offers**. Now evolving it into the digital layer for
+local commerce — from metropolitan supermarkets to mountain villages: free, concierge-quality
+digital storefronts and browsable menus for the businesses every other platform ignores.
 → [gethuntly.eu](https://www.gethuntly.eu) · [showcase repo](https://github.com/Gaius114/huntly-showcase)
 
 ## 🛠 Open source & AI tooling
